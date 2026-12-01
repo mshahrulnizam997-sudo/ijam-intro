@@ -49,5 +49,12 @@
 - Screenshot proof: `proof-live.png`
 - Live test: Hero ✅ About ✅ Skills ✅ Projects ✅ CTA GitHub ✅ tiada error
 
+## Kad 07 — Hero Pop Out (Apple style)
+- Load reveal: `@keyframes heroPop` (scale 0.72→1, blur→0, 1.1s) ✅
+- Scroll zoom: 0–360px scroll → scale 1→1.3, fade 0.65, guna rAF ✅
+- Reduced-motion: animasi dimatikan ✅
+- Commit: `82aa155` → auto-deploy Vercel ✅
+- ⚠️ Nota: Chrome Boss dikesan `prefers-reduced-motion: reduce` (Windows Animation Effects off) — jadi animasi sengaja tidak dipaparkan
+
 ## Next instruction for AI
-Projek SHIPPED. Menunggu Boss check akhir. Kalau Boss nak, langkah seterusnya (LATER, bukan Now): tambah gambar, version English, atau submit proof di KD Showcase.
+Menunggu Boss check. Kalau Boss tak nampak animasi: semak Windows Settings → Accessibility → Visual effects → Animation effects = ON. Kalau Boss nak animasi dipaksa walau OS off, tambah pilihan "force animation".

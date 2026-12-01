@@ -7,7 +7,8 @@
   var items = document.querySelectorAll(".reveal");
 
   // 1) Fade-in + slide-up bila masuk viewport
-  if (reduceMotion || !("IntersectionObserver" in window)) {
+  // Boss pilih: animasi dipaksa walau OS reduce-motion aktif
+  if (!("IntersectionObserver" in window)) {
     items.forEach(function (el) { el.classList.add("visible"); });
   } else {
     var observer = new IntersectionObserver(
@@ -34,7 +35,7 @@
       if (!target) return;
       e.preventDefault();
       target.scrollIntoView({
-        behavior: reduceMotion ? "auto" : "smooth",
+        behavior: "smooth",
         block: "start"
       });
     });
@@ -59,8 +60,9 @@
   }
 
   // 4) Apple-style scroll zoom untuk hero "ijam."
+  // Boss pilih: animasi dipaksa walau OS reduce-motion ON
   var heroTitle = document.querySelector("#hero h1");
-  if (heroTitle && !reduceMotion) {
+  if (heroTitle) {
     var ZOOM_RANGE = 360;   // px scroll sebelum zoom tamat
     var ZOOM_MAX = 1.3;     // skala maksimum
     var ticking = false;

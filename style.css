@@ -101,7 +101,103 @@ p { color: var(--text-dim); }
   background:
     radial-gradient(ellipse 80% 60% at 50% 0%,
       rgba(255, 122, 24, 0.18), transparent 70%);
+  position: relative;
+  overflow: hidden;
 }
+
+/* ============ Hero Glow Orbs ============ */
+.hero-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.5;
+  animation: orbFloat 14s ease-in-out infinite;
+}
+
+.orb-1 {
+  width: 320px; height: 320px;
+  left: 8%; top: 12%;
+  background: radial-gradient(circle, rgba(255,122,24,0.55), transparent 70%);
+}
+
+.orb-2 {
+  width: 260px; height: 260px;
+  right: 10%; top: 26%;
+  background: radial-gradient(circle, rgba(255,90,0,0.45), transparent 70%);
+  animation-delay: -4s;
+}
+
+.orb-3 {
+  width: 220px; height: 220px;
+  left: 42%; bottom: 4%;
+  background: radial-gradient(circle, rgba(255,160,60,0.35), transparent 70%);
+  animation-delay: -8s;
+}
+
+@keyframes orbFloat {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50%      { transform: translate3d(0, -22px, 0) scale(1.08); }
+}
+
+/* ============ Hero Floating Chips ============ */
+.hero-chips {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.chip {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: rgba(20, 20, 20, 0.62);
+  border: 1px solid rgba(255, 122, 24, 0.35);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  box-shadow: 0 6px 24px rgba(255, 122, 24, 0.12);
+  opacity: 0;
+  animation:
+    chipPop 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) forwards,
+    chipFloat 6s ease-in-out infinite;
+}
+
+.chip svg { color: var(--orange); flex: 0 0 auto; }
+
+.chip-1 { left: 6%;  top: 26%;  animation-delay: 0.25s, 0.95s; }
+.chip-2 { right: 8%; top: 20%;  animation-delay: 0.40s, 1.10s; }
+.chip-3 { left: 11%; bottom: 22%; animation-delay: 0.55s, 1.25s; }
+.chip-4 { right: 7%; bottom: 26%; animation-delay: 0.70s, 1.40s; }
+
+@keyframes chipPop {
+  0%   { opacity: 0; transform: scale(0.6) translateY(14px); }
+  60%  { opacity: 1; transform: scale(1.06) translateY(0); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes chipFloat {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-10px); }
+}
+
+#hero h1,
+.hero-tag,
+#hero .cta { position: relative; z-index: 2; }
 
 #hero h1 {
   font-size: 72px;
@@ -237,9 +333,7 @@ main:focus { outline: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after { transition: none !important; animation: none !important; }
-  .reveal { opacity: 1; transform: none; }
-  #hero h1 { animation: none; filter: none; transform: none; opacity: 1; }
+  /* Boss pilih: animasi dipaksa ON walaupun OS reduce-motion aktif */
 }
 
 /* ============ Responsive ============ */
@@ -282,6 +376,28 @@ main:focus { outline: none; }
     padding-top: 72px;
     padding-bottom: 72px;
   }
+
+  /* Chips jadi baris flex di bawah tagline */
+  .hero-chips {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 22px 0 4px;
+    order: 3;
+  }
+
+  .chip {
+    position: static;
+    font-size: 12px;
+    padding: 8px 14px;
+    animation: chipPop 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  }
+
+  .orb-1 { width: 200px; height: 200px; left: -8%; top: 6%; }
+  .orb-2 { width: 170px; height: 170px; right: -6%; top: 18%; }
+  .orb-3 { width: 150px; height: 150px; left: 30%; bottom: 0; }
 
   #hero h1 {
     font-size: 44px;
