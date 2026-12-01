@@ -6,7 +6,7 @@
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var items = document.querySelectorAll(".reveal");
 
-  // 1) Fade-in + slide-up bila masuk viewport
+  // 1) Fade-in + slide-up bila masuk viewport (main semula bila scroll balik)
   // Boss pilih: animasi dipaksa walau OS reduce-motion aktif
   if (!("IntersectionObserver" in window)) {
     items.forEach(function (el) { el.classList.add("visible"); });
@@ -16,7 +16,9 @@
         entries.forEach(function (entry) {
           if (entry.isIntersecting) {
             entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
+          } else {
+            // keluar viewport → reset supaya boleh main semula
+            entry.target.classList.remove("visible");
           }
         });
       },

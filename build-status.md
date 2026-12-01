@@ -57,4 +57,4 @@
 - ⚠️ Nota: Chrome Boss dikesan `prefers-reduced-motion: reduce` (Windows Animation Effects off) — jadi animasi sengaja tidak dipaparkan
 
 ## Next instruction for AI
-Menunggu Boss check. Kalau Boss tak nampak animasi: semak Windows Settings → Accessibility → Visual effects → Animation effects = ON. Kalau Boss nak animasi dipaksa walau OS off, tambah pilihan "force animation".
+Kad 08 selesai: glow orbs + 4 floating chips (Networking, AI, Bots, Automation), pop-in stagger + float loop, animasi dipaksa ON (pilihan B Boss). Live: https://ijam-intro.vercel.app/ · Commit `dbb0480`. Menunggu check Boss.
