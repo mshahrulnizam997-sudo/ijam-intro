@@ -57,4 +57,39 @@
       }, { passive: true });
     });
   }
+
+  // 4) Apple-style scroll zoom untuk hero "ijam."
+  var heroTitle = document.querySelector("#hero h1");
+  if (heroTitle && !reduceMotion) {
+    var ZOOM_RANGE = 360;   // px scroll sebelum zoom tamat
+    var ZOOM_MAX = 1.3;     // skala maksimum
+    var ticking = false;
+
+    var applyZoom = function () {
+      var y = window.scrollY || window.pageYOffset || 0;
+      var p = Math.min(Math.max(y / ZOOM_RANGE, 0), 1);
+      var eased = 1 - Math.pow(1 - p, 2); // ease-out
+      var scale = 1 + (ZOOM_MAX - 1) * eased;
+      var fade = 1 - eased * 0.35;       // pudar sedikit bila membesar
+      heroTitle.style.transform = "scale(" + scale.toFixed(3) + ")";
+      heroTitle.style.opacity = fade.toFixed(3);
+      ticking = false;
+    };
+
+    var onScroll = function () {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(applyZoom);
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    applyZoom();
+
+    // lepas animasi load habis, buang animation supaya transform scroll berkuasa
+    window.setTimeout(function () {
+      heroTitle.style.animation = "none";
+      heroTitle.style.transform = "scale(1)";
+      heroTitle.style.opacity = "1";
+    }, 1150);
+  }
 })();

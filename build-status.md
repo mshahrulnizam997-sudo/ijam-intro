@@ -4,9 +4,9 @@
 - Name: ijam-intro
 - Build shape: Content-led site
 - Shape confirmation: Confirmed
-- Current Master Guide stage: Plan (diluluskan)
-- Current phase: Ready to Build
-- Current work card: `work-cards/01-page-skeleton.md`
+- Current Master Guide stage: Shipped
+- Current phase: Selesai — menunggu check Boss
+- Current work card: `work-cards/06-github-vercel-proof.md` (selesai)
 
 ## Completed work cards
 - [x] 01 Page Skeleton
@@ -14,7 +14,7 @@
 - [x] 03 Cards & Animations
 - [x] 04 Mobile Polish
 - [x] 05 Review & Fix
-- [ ] 06 GitHub + Vercel Proof
+- [x] 06 GitHub + Vercel Proof
 
 ## In progress
 - Menunggu Boss test Work Card 01 → jawab `continue` untuk Kad 02
@@ -42,5 +42,12 @@
 - Isu: heading section tertutup navbar sticky bila klik anchor
 - Fix terkecil: `scroll-margin-top: 90px` (desktop) / `130px` (mobile) — ✅ dilaksanakan
 
+## Proof (Kad 06)
+- GitHub: https://github.com/mshahrulnizam997-sudo/ijam-intro (public)
+- Live: https://ijam-intro.vercel.app/
+- Deploy: Vercel Production, commit `build: ijam intro site`
+- Screenshot proof: `proof-live.png`
+- Live test: Hero ✅ About ✅ Skills ✅ Projects ✅ CTA GitHub ✅ tiada error
+
 ## Next instruction for AI
-Boss test Kad 05 (anchor nav tak tertutup). Lulus → Boss kata `continue` → mula Kad 06 (GitHub push + Vercel deploy).
+Projek SHIPPED. Menunggu Boss check akhir. Kalau Boss nak, langkah seterusnya (LATER, bukan Now): tambah gambar, version English, atau submit proof di KD Showcase.
