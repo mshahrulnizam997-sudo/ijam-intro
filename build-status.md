@@ -56,5 +56,10 @@
 - Commit: `82aa155` → auto-deploy Vercel ✅
 - ⚠️ Nota: Chrome Boss dikesan `prefers-reduced-motion: reduce` (Windows Animation Effects off) — jadi animasi sengaja tidak dipaparkan
 
+## Kad 09 — Reveal Boleh Main Semula
+- Tukar IntersectionObserver: tambah kelas `visible` bila masuk viewport, **buang bila keluar** (sebelum ini `unobserve` = main sekali sahaja)
+- Hasil ujian live: scroll bawah → card hilang kelas → scroll naik → card animate semula ✅
+- Commit: `0f9aa24` → auto-deploy ✅
+
 ## Next instruction for AI
-Kad 08 selesai: glow orbs + 4 floating chips (Networking, AI, Bots, Automation), pop-in stagger + float loop, animasi dipaksa ON (pilihan B Boss). Live: https://ijam-intro.vercel.app/ · Commit `dbb0480`. Menunggu check Boss.
+Menunggu check Boss. Kalau Boss suka replay tapi rasa terlalu kerap, boleh tambah "ignoreReplay" atau threshold berbeza.

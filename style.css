@@ -84,6 +84,21 @@ section {
 
 section:last-of-type { border-bottom: none; }
 
+/* ============ Visual Abstrak ============ */
+#about,
+#contact {
+  background-image:
+    radial-gradient(rgba(255, 122, 24, 0.10) 1px, transparent 1px);
+  background-size: 26px 26px;
+  background-position: 0 0;
+}
+
+#contact {
+  background-image:
+    radial-gradient(rgba(255, 122, 24, 0.08) 1px, transparent 1px),
+    radial-gradient(ellipse 60% 70% at 70% 20%, rgba(255, 122, 24, 0.10), transparent 70%);
+}
+
 h2 {
   font-size: 36px;
   font-weight: 700;
@@ -272,6 +287,28 @@ p { color: var(--text-dim); }
   font-weight: 600;
   color: var(--text);
   margin-bottom: 8px;
+}
+
+/* ============ Card Icon Badge ============ */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  color: var(--orange);
+  background: linear-gradient(145deg, rgba(255,122,24,0.16), rgba(255,122,24,0.04));
+  border: 1px solid rgba(255,122,24,0.32);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, color 0.35s ease;
+}
+
+.card:hover .badge,
+.card:focus-within .badge {
+  transform: translateY(-2px) rotate(-4deg);
+  box-shadow: 0 8px 24px rgba(255,122,24,0.28);
+  color: #ffb173;
 }
 
 .card:hover {
