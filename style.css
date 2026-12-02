@@ -210,6 +210,37 @@ p { color: var(--text-dim); }
   50%      { transform: translateY(-10px); }
 }
 
+/* ============ Hero Avatar Pixel ============ */
+.hero-avatar {
+  display: block;
+  margin: 0 auto 20px;
+  width: 140px;
+  height: 140px;
+  border-radius: 22px;
+  border: 2px solid rgba(255, 122, 24, 0.5);
+  box-shadow: 0 10px 44px rgba(255, 122, 24, 0.28);
+  image-rendering: pixelated;
+  position: relative;
+  z-index: 2;
+  opacity: 0;
+  animation:
+    avatarPop 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.15s forwards,
+    avatarFloat 5s ease-in-out 1s infinite;
+}
+
+@keyframes avatarPop {
+  0%   { opacity: 0; transform: scale(0.55) translateY(20px); }
+  60%  { opacity: 1; transform: scale(1.07) translateY(0); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes avatarFloat {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-8px); }
+}
+
+body.paused .hero-avatar { animation-play-state: paused, paused; }
+
 /* ============ Hero Pill Label ============ */
 .hero-pill {
   display: inline-block;
@@ -705,6 +736,7 @@ main:focus { outline: none; }
   .marquee-content { font-size: 12px; letter-spacing: 3px; }
   #cta-band { padding: 60px 18px; border-radius: 12px; }
   .hero-pill { font-size: 10px; letter-spacing: 2px; padding: 6px 14px; }
+  .hero-avatar { width: 108px; height: 108px; border-radius: 18px; margin-bottom: 16px; }
 }
 
 @media (max-width: 380px) {
