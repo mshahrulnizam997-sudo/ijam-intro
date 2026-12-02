@@ -79,5 +79,14 @@
 - Commit: `8e31da7` + `53d1f5a` (vendor lenis) → deploy ✅
 - Nota: semakan `typeof Lenis` mesti guna world "main" (isolated world tak nampak global page)
 
+## Kad 12 — Fasa 2A + 2B (Fun + Character)
+- 2A: tagline berputar (5 variasi random) ✅ · status badge "⚡ Sedia untuk projek menarik" (dot hijau pulse) ✅ · footer "Dibina dengan kopi & AI" ✅ (commit `365b36e`)
+- 2B: avatar pixel — `ijam brand.jpg` di-crop band tengah (buang teks quote) → downsample 96px → upscale nearest 480px (`ijam-pixel.png`) ✅
+  - Hero: avatar atop, pop-in + float, border orange, `image-rendering: pixelated` ✅
+  - Favicon: tukar ke `ijam-pixel.png` ✅
+  - OG/Twitter card: `og-image.png` 1200x630 (bg gradient + avatar + teks) ✅
+  - `.gitignore`: `ijam-brand.jpg` + `ijam.png` di-exclude dari repo public ✅
+  - Commit: `a962c7f` · Ujian live: avatar load ✅ favicon 200 ✅ og 200 ✅ tagline random ✅
+
 ## Next instruction for AI
-Menunggu check Boss atas semua elemen kad 11. Live: https://ijam-intro.vercel.app/
+Tinggal Fasa 2C (easter egg konfeti klik nama 5x + custom cursor dot) dan 2D (content detail — perlukan fakta dari Boss). Menunggu arahan.
