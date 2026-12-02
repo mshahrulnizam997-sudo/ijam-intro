@@ -328,11 +328,23 @@ p { color: var(--text-dim); }
   transform: translateY(0);
 }
 
-/* stagger ringan untuk card */
-.cards-grid .reveal:nth-child(2) { transition-delay: 0.08s; }
-.cards-grid .reveal:nth-child(3) { transition-delay: 0.16s; }
-.cards-grid .reveal:nth-child(4) { transition-delay: 0.24s; }
-.cards-grid .reveal:nth-child(5) { transition-delay: 0.32s; }
+/* stagger ringan untuk card — sibling-index() + fallback nth-child */
+.cards-grid .reveal {
+  --stagger-step: 0.08s;
+}
+
+@supports (transition-delay: calc(sibling-index() * 0.1s)) {
+  .cards-grid .reveal {
+    transition-delay: calc((sibling-index() - 1) * var(--stagger-step));
+  }
+}
+
+@supports not (transition-delay: calc(sibling-index() * 0.1s)) {
+  .cards-grid .reveal:nth-child(2) { transition-delay: 0.08s; }
+  .cards-grid .reveal:nth-child(3) { transition-delay: 0.16s; }
+  .cards-grid .reveal:nth-child(4) { transition-delay: 0.24s; }
+  .cards-grid .reveal:nth-child(5) { transition-delay: 0.32s; }
+}
 
 /* ============ Footer ============ */
 footer {
