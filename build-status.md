@@ -61,5 +61,12 @@
 - Hasil ujian live: scroll bawah → card hilang kelas → scroll naik → card animate semula ✅
 - Commit: `0f9aa24` → auto-deploy ✅
 
+## Kad 10 — Aksesibiliti & Modernisasi (Modern Web Guidance)
+- Analisis legacy-scan: 1 finding (`:nth-child` stagger) → dibetulkan dengan `sibling-index()` + fallback (`2ceb330`) → re-scan 0 findings
+- Hero zoom: CSS `animation-timeline: view()` (browser moden) + JS rAF fallback (`f0b2788`)
+- Butang jeda animasi di hero (WCAG 2.2.2) — label berubah, tanpa aria-pressed
+- Meta description + OG tags + favicon SVG inline "i." gradient orange
+- Ujian live: toggle jeda ✅ · SDA aktif tanpa inline JS ✅ · meta/favicon ✅
+
 ## Next instruction for AI
-Menunggu check Boss. Kalau Boss suka replay tapi rasa terlalu kerap, boleh tambah "ignoreReplay" atau threshold berbeza.
+Menunggu check Boss. Site live: https://ijam-intro.vercel.app/ · Repo: https://github.com/mshahrulnizam997-sudo/ijam-intro
