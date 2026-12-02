@@ -68,5 +68,16 @@
 - Meta description + OG tags + favicon SVG inline "i." gradient orange
 - Ujian live: toggle jeda ✅ · SDA aktif tanpa inline JS ✅ · meta/favicon ✅
 
+## Kad 11 — BikeBear Energy + Polpharma Motion
+- A1 Marquee strip (NETWORK ✦ AI ✦ AUTOMATION ✦ BOTS ✦ TROUBLESHOOTING ✦ DOCUMENTATION) — seamless loop, pause ikut butang jeda ✅
+- A2 Pill hero "HELLO, SAYA IJAM" (pop-in delay) ✅
+- A3 CTA band "SAYA SUKA BUAT BENDA." gradient orange + CTA hitam ✅
+- P1 Parallax orbs — CSS `animation-timeline: scroll(root)` ✅
+- P2 Heading line-reveal (h2 + span.line, mask translateY) ✅
+- P3 Lenis smooth scroll — vendored `lenis.min.js` local (CDN blocked) ✅ aktif `lenis lenis-smooth`
+- P4 Card clip-path wipe reveal ✅
+- Commit: `8e31da7` + `53d1f5a` (vendor lenis) → deploy ✅
+- Nota: semakan `typeof Lenis` mesti guna world "main" (isolated world tak nampak global page)
+
 ## Next instruction for AI
-Menunggu check Boss. Site live: https://ijam-intro.vercel.app/ · Repo: https://github.com/mshahrulnizam997-sudo/ijam-intro
+Menunggu check Boss atas semua elemen kad 11. Live: https://ijam-intro.vercel.app/
