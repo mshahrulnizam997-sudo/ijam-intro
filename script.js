@@ -16,6 +16,19 @@
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var items = document.querySelectorAll(".reveal");
 
+  // 0.5) Tagline berputar — random setiap refresh (diluluskan Boss)
+  var TAGLINES = [
+    "Builder dari Malaysia — network, AI & automation.",
+    "Buat benda, pecah benda, baiki benda.",
+    "Kopi, terminal, dan benda yang berfungsi.",
+    "Satu langkah satu masa.",
+    "Kalau boleh automate, kenapa buat manual?"
+  ];
+  var tagEl = document.getElementById("heroTag");
+  if (tagEl) {
+    tagEl.textContent = TAGLINES[Math.floor(Math.random() * TAGLINES.length)];
+  }
+
   // 1) Fade-in + slide-up bila masuk viewport (main semula bila scroll balik)
   // Boss pilih: animasi dipaksa walau OS reduce-motion aktif
   if (!("IntersectionObserver" in window)) {
