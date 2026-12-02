@@ -3,6 +3,16 @@
 (function () {
   "use strict";
 
+  // 0) Lenis smooth scroll (diluluskan Boss — satu-satunya library)
+  if (typeof Lenis !== "undefined") {
+    var lenis = new Lenis({ lerp: 0.12, wheelMultiplier: 1 });
+    var lenisRaf = function (time) {
+      lenis.raf(time);
+      window.requestAnimationFrame(lenisRaf);
+    };
+    window.requestAnimationFrame(lenisRaf);
+  }
+
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var items = document.querySelectorAll(".reveal");
 
