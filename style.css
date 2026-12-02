@@ -240,6 +240,22 @@ p { color: var(--text-dim); }
   }
 }
 
+/* Scroll-driven zoom (CSS sahaja, browser moden) — fallback JS rAF bila tak support */
+@supports (animation-timeline: view()) {
+  #hero h1 {
+    animation:
+      heroPop 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) both,
+      heroZoom linear both;
+    animation-timeline: auto, view();
+    animation-range: normal, exit 0% exit 90%;
+  }
+}
+
+@keyframes heroZoom {
+  from { transform: scale(1); opacity: 1; }
+  to   { transform: scale(1.3); opacity: 0.6; }
+}
+
 .hero-tag { font-size: 20px; margin: 16px 0 32px; }
 
 #about p { max-width: 720px; }
@@ -344,6 +360,38 @@ p { color: var(--text-dim); }
   .cards-grid .reveal:nth-child(3) { transition-delay: 0.16s; }
   .cards-grid .reveal:nth-child(4) { transition-delay: 0.24s; }
   .cards-grid .reveal:nth-child(5) { transition-delay: 0.32s; }
+}
+
+/* ============ Butang Jeda Animasi ============ */
+.pause-btn {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.pause-btn:hover,
+.pause-btn:focus-visible {
+  color: var(--text);
+  border-color: var(--orange);
+}
+
+/* Keadaan jeda: orbs + chips berhenti */
+body.paused .orb,
+body.paused .chip,
+body.paused .hero-glow .orb {
+  animation-play-state: paused;
+}
+
+body.paused .chip {
+  animation-play-state: paused, paused;
 }
 
 /* ============ Footer ============ */

@@ -61,10 +61,10 @@
     });
   }
 
-  // 4) Apple-style scroll zoom untuk hero "ijam."
-  // Boss pilih: animasi dipaksa walau OS reduce-motion ON
+  // 4) Hero zoom — CSS scroll-driven di browser moden, JS rAF fallback di browser lama
   var heroTitle = document.querySelector("#hero h1");
-  if (heroTitle) {
+  var supportsSDA = typeof CSS !== "undefined" && CSS.supports && CSS.supports("animation-timeline: view()");
+  if (heroTitle && !supportsSDA) {
     var ZOOM_RANGE = 360;   // px scroll sebelum zoom tamat
     var ZOOM_MAX = 1.3;     // skala maksimum
     var ticking = false;
@@ -95,5 +95,14 @@
       heroTitle.style.transform = "scale(1)";
       heroTitle.style.opacity = "1";
     }, 1150);
+  }
+
+  // 5) Butang jeda animasi (orbs + chips float) — label berubah, tiada aria-pressed
+  var pauseBtn = document.getElementById("pauseBtn");
+  if (pauseBtn) {
+    pauseBtn.addEventListener("click", function () {
+      var paused = document.body.classList.toggle("paused");
+      pauseBtn.textContent = paused ? "Main animasi" : "Jeda animasi";
+    });
   }
 })();
