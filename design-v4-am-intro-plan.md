@@ -122,9 +122,10 @@ Grid       1280 lebar, kandungan 1200, gutter 24, section gap ~96
 | R1 Frame + tokens | ✅ — latar #F6F5F1, penanda fold y=720 (dipadam lepas lulus) |
 | R2 Header + hero | ✅ — LULUS Boss. `>_ijam` + nav + Contact me (crimson) · SAYA SUKA (hitam)/BINA BENDA. (crimson) 76px · lead · CTA "Jom borak →" + "Lihat projek" · status `● Online — sedia borak` · chibi balcony 400px |
 | R3 Marquee + Tentang + Skills | ✅ — marquee indigo mono · kad putih bio + chibi cafe 240px · 3 kad skill (Jaringan / AI & Automasi / Sistem + tag tech) |
-| R4 Projek | ✅ — **Saga kad besar**: chibi kereta 300px + tag flame + cerita RM300-400 + chips + **2 gambar wajib dalam frame indigo** (UI APK 140×380 · player AA berfungsi 192×380, caption mono) · WA AI Bot + Vibe 101 kad kecil |
-| R5 Cara Kerja + Hubungi + Footer | ✅ — Plan→Build→Check→Ship + chibi diagnostic · kad indigo "WhatsApp pun boleh, emel pun boleh" + WA/Emel/GitHub + chibi melambai · footer indigo |
+| R4 Projek | ✅ — **Saga kad besar**: chibi kereta 300px + tag flame + cerita RM300-400 + chips · WA AI Bot + Vibe 101 kad kecil. **Gambar: CHIBI SAHAJA** — arahan Boss 10 Dis: 2 gambar UI APK + player AA **dibuang** dari kad Saga |
+| R5 Cara Kerja + Hubungi + Footer | ✅ — Plan→Build→Check→Ship + chibi · kad indigo "WhatsApp pun boleh, emel pun boleh" + WA/Emel/GitHub + chibi melambai · footer indigo |
 | R6 Audit | ✅ **0 findings** (high/medium/low semua 0) selepas fix kontras: flame teks #F46036→#C2410C, peach #FDBA74 atas indigo, hijau dot #16A34A→#15803D, caption #C9C4BC→#6F6A5E, label 10px→11px |
+| **R6b Chibi swap (10 Dis)** | ✅ Boss tambah `Pictures\ijam\chibi 1/2/3.png` (bersih, 670px) — semua chibi di-upgrade: **hero = balcony, About = cafe, Cara Kerja = data center** (dulu foto diagnosis sebenar). **5/5 gambar dalam page = chibi sahaja** |
 | R7 Implement + deploy | ⏳ menunggu izin Boss |
 
 **Pengajaran sesi:** (1) `save_file` SAVE KE FRONT TAB — semak/tab-switch via `open_file` sebelum save; bila tersalah save ke fail salinan, restore dari git. (2) `layers.reparent` tinggalkan offset asal → sentiasa `set_properties x:0,y:0`. (3) id node BOLEH bergeser selepas edit — semak dengan `get_node` sebelum fix kod warna.
