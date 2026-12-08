@@ -3,20 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ijam. — Builder dari Malaysia</title>
-  <meta name="description" content="Perkenalan ijam — builder dari Malaysia yang kerja pada network, AI & automation. Lihat skills, projek dan hubungi di GitHub.">
-  <meta property="og:title" content="ijam. — Builder dari Malaysia">
-  <meta property="og:description" content="Network, AI & automation. Skills, projek dan kontak di satu page.">
+  <title>Hai, saya ijam. — Portfolio</title>
+  <meta name="description" content="Perkenalan ijam — budak yang suka korek. Network, AI & automasi dari Malaysia. Satu langkah satu masa.">
+  <meta property="og:title" content="Hai, saya ijam.">
+  <meta property="og:description" content="Network, AI & automasi — dibina satu langkah satu masa.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ijam-intro.vercel.app/">
   <meta property="og:image" content="https://ijam-intro.vercel.app/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ijam. — Builder dari Malaysia">
-  <meta name="twitter:description" content="Network, AI & automation. Skills, projek dan kontak di satu page.">
+  <meta name="twitter:title" content="Hai, saya ijam.">
+  <meta name="twitter:description" content="Network, AI & automasi — dibina satu langkah satu masa.">
   <meta name="twitter:image" content="https://ijam-intro.vercel.app/og-image.png">
   <link rel="icon" type="image/png" href="ijam-pixel.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,131 +28,123 @@
 
   <header class="navbar">
     <nav aria-label="Navigasi utama">
-      <a href="#hero" class="brand">ijam.</a>
+      <a href="#hero" class="brand">ijam</a>
       <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#apa">Apa saya buat</a></li>
+        <li><a href="#projek">Projek</a></li>
       </ul>
+      <!-- TODO: tukar ke pautan WhatsApp sebenar (wa.me/60xxxxxxxxx) bila Boss sedia -->
+      <a class="nav-cta" href="https://wa.me/" rel="noopener">WhatsApp</a>
     </nav>
   </header>
 
   <main>
+    <!-- 02 HERO -->
     <section id="hero">
-      <div class="hero-glow" aria-hidden="true">
-        <span class="orb orb-1"></span>
-        <span class="orb orb-2"></span>
-        <span class="orb orb-3"></span>
-      </div>
-
-      <div class="hero-chips" aria-hidden="true">
-        <span class="chip chip-1">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M12 7v6M12 13l-5 3M12 13l5 3"/></svg>
-          Networking
-        </span>
-        <span class="chip chip-2">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M18 16l.8 2.2L21 19l-2.2.8L18 22l-.8-2.2L15 19l2.2-.8z"/></svg>
-          AI
-        </span>
-        <span class="chip chip-3">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/><circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/><path d="M9 16h6"/></svg>
-          Bots
-        </span>
-        <span class="chip chip-4">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
-          Automation
-        </span>
-      </div>
-
-      <img class="hero-avatar" src="ijam-pixel.png" alt="Avatar pixel ijam" width="140" height="140">
-      <p class="hero-pill" aria-hidden="true">HELLO, SAYA IJAM</p>
-      <h1>ijam.</h1>
-      <p class="hero-tag" id="heroTag">Builder dari Malaysia — network, AI &amp; automation.</p>
-      <p class="status-badge"><span class="dot" aria-hidden="true"></span>Sedia untuk projek menarik</p>
-      <a class="cta" href="https://github.com/mshahrulnizam997-sudo" target="_blank" rel="noopener">Hubungi Saya</a>
-      <button type="button" class="pause-btn" id="pauseBtn">Jeda animasi</button>
+      <img class="hero-avatar" src="ijam-pixel.png" alt="Avatar pixel ijam" width="96" height="96" fetchpriority="high">
+      <h1>Hai, saya&nbsp;ijam.</h1>
+      <p class="hero-sub">Saya suka bina benda — network, bot, automasi.<br>Belajar sambil buat, satu langkah satu masa.</p>
+      <p class="status-badge"><span class="dot" aria-hidden="true"></span>Online — sedia borak</p>
     </section>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span class="marquee-content">NETWORK <i>✦</i> AI <i>✦</i> AUTOMATION <i>✦</i> BOTS <i>✦</i> TROUBLESHOOTING <i>✦</i> DOCUMENTATION <i>✦</i>&nbsp;</span>
-        <span class="marquee-content">NETWORK <i>✦</i> AI <i>✦</i> AUTOMATION <i>✦</i> BOTS <i>✦</i> TROUBLESHOOTING <i>✦</i> DOCUMENTATION <i>✦</i>&nbsp;</span>
-      </div>
-    </div>
-
-    <section id="about">
-      <h2 class="reveal"><span class="line">About</span></h2>
-      <p>Hai, saya ijam — dari Malaysia. Saya suka buat benda: dari setup network sampai automate kerja harian dengan AI. Sekarang tengok learning journey dalam komuniti KrackedDevs, belajar build satu langkah satu masa.</p>
-      <p>Website ni sendiri adalah proof — dibina dengan kaedah plan → build → check → ship.</p>
+    <!-- 03 TENTANG SAYA -->
+    <section id="tentang">
+      <p class="eyebrow">TENTANG SAYA</p>
+      <p class="bio reveal">Aku bukan graduan CS atau orang korporat. Aku budak yang suka korek — router apa pasal slow, script apa pasal gagal, bot apa pasal reply lambat. Cara aku belajar: buat dulu, rosak, baiki, catat. Semua nota aku simpan dalam fail supaya esok aku (atau AI aku) boleh sambung kerja. Dari Malaysia, kerja dari mana-mana yang ada internet.</p>
     </section>
 
-    <section id="skills">
-      <h2 class="reveal"><span class="line">Skills</span></h2>
-      <div class="cards-grid">
-        <article class="card reveal">
-          <h3>Networking</h3>
-          <p>Setup, konfigurasi dan troubleshoot network — router, firewall, IPPBX.</p>
-        </article>
-        <article class="card reveal">
-          <h3>AI &amp; Automation</h3>
-          <p>Guna AI untuk automate kerja harian dan bina aliran kerja pintar.</p>
-        </article>
-        <article class="card reveal">
-          <h3>Bot &amp; Scripting</h3>
-          <p>WhatsApp bot, script PowerShell, tool kecil yang selesaikan masalah.</p>
-        </article>
-        <article class="card reveal">
-          <h3>Troubleshooting</h3>
-          <p>Suka cari punca sebenar — bukan sekadar tutup gejala.</p>
-        </article>
-        <article class="card reveal">
-          <h3>Documentation</h3>
-          <p>Rekod kerja dalam fail supaya senang disambung bila-bila masa.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects">
-      <h2 class="reveal"><span class="line">Projects</span></h2>
-      <div class="cards-grid">
-        <article class="card reveal">
-          <span class="badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5-8 4.5-8-4.5z"/><path d="M4 12l8 4.5 8-4.5"/><path d="M4 16.5L12 21l8-4.5"/></svg>
+    <!-- 04 APA SAYA BUAT -->
+    <section id="apa">
+      <p class="eyebrow">APA SAYA BUAT</p>
+      <div class="rows">
+        <article class="row reveal">
+          <span class="icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="17" y="16" width="5" height="5" rx="1"/><rect x="3" y="16" width="5" height="5" rx="1"/><rect x="10" y="2" width="4" height="5" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>
           </span>
-          <h3>KDBM Lite</h3>
-          <p>Framework kerja berasaskan fail: spec → build → check → ship.</p>
+          <div class="row-text">
+            <h3>Jaringan</h3>
+            <p>Setup router, firewall, VPN — pasti semua boleh connect.</p>
+          </div>
         </article>
-        <article class="card reveal">
-          <span class="badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.4-3 8-7 10-4-2-7-5.6-7-10V6z"/><circle cx="12" cy="10" r="1.6"/><path d="M12 11.6v4M9.4 13.6h5.2"/></svg>
+        <article class="row reveal">
+          <span class="icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4H8"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
           </span>
-          <h3>RAC Remote Access</h3>
-          <p>Setup akses remote ke peranti office — firewall, switch, IPPBX.</p>
+          <div class="row-text">
+            <h3>AI &amp; Automasi</h3>
+            <p>Bot WhatsApp dan script yang buat kerja berulang untuk aku.</p>
+          </div>
         </article>
-        <article class="card reveal">
-          <span class="badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15a2 2 0 0 1-2 2H8l-4 3V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/><circle cx="9" cy="10.5" r="1"/><circle cx="15" cy="10.5" r="1"/></svg>
+        <article class="row reveal">
+          <span class="icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg>
           </span>
-          <h3>WhatsApp AI Bot</h3>
-          <p>Bot WhatsApp yang jawab automatik dengan bantuan AI.</p>
+          <div class="row-text">
+            <h3>Sistem</h3>
+            <p>Simpan, backup, dokumentasi — semua kemas dalam fail.</p>
+          </div>
         </article>
       </div>
     </section>
 
-    <section id="cta-band" class="reveal">
-      <p class="cta-band-text">SAYA SUKA<br>BUAT BENDA.</p>
-      <a class="cta cta-dark" href="https://github.com/mshahrulnizam997-sudo" target="_blank" rel="noopener">Hubungi Saya</a>
+    <!-- 05 PROJEK -->
+    <section id="projek">
+      <p class="eyebrow">PROJEK</p>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg>
+          </span>
+          <div class="card-text">
+            <p class="tag">LEARNING</p>
+            <h3>Vibe 101 Journey</h3>
+            <p>Perjalanan belajar build dalam komuniti KrackedDevs — dari idea sampai sistem hidup.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <span class="icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>
+          </span>
+          <div class="card-text">
+            <p class="tag">AUTOMATION</p>
+            <h3>WhatsApp AI Bot</h3>
+            <p>Bot yang balas, cari maklumat dan jalankan aliran kerja tanpa tunggu manusia.</p>
+          </div>
+        </article>
+        <article class="card card-wide reveal">
+          <span class="icon-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M6 9V3"/></svg>
+          </span>
+          <div class="card-text">
+            <p class="tag">METODOLOGI</p>
+            <h3>Cara Saya Kerja</h3>
+            <p>Plan → Build → Check → Ship. Setiap kali sama supaya hasil boleh diulang.</p>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section id="contact">
-      <h2 class="reveal"><span class="line">Contact</span></h2>
-      <a class="cta" href="https://github.com/mshahrulnizam997-sudo" target="_blank" rel="noopener">Hubungi Saya</a>
+    <!-- 06 HUBUNGI -->
+    <section id="hubungi" class="band reveal">
+      <h2>Nak borak pasal projek?</h2>
+      <p class="band-sub">WhatsApp pun boleh, emel pun boleh.</p>
+      <div class="band-btns">
+        <!-- TODO: tukar ke pautan WhatsApp sebenar (wa.me/60xxxxxxxxx) bila Boss sedia -->
+        <a class="btn btn-wa" href="https://wa.me/" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>
+          WhatsApp
+        </a>
+        <a class="btn btn-mail" href="mailto:">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/></svg>
+          Emel
+        </a>
+      </div>
     </section>
   </main>
 
   <footer>
-    <p>© 2026 ijam. Dibina dengan kopi &amp; AI — untuk Vibe 101 @ KrackedDevs</p>
+    <p>© 2026 ijam — dibina satu langkah satu masa · Vibe 101 @ KrackedDevs</p>
   </footer>
 
   <script src="lenis.min.js"></script>
