@@ -5,8 +5,18 @@
 - Build shape: Content-led site
 - Shape confirmation: Confirmed
 - Current Master Guide stage: Shipped
-- Current phase: Selesai — menunggu check Boss
-- Current work card: `work-cards/06-github-vercel-proof.md` (selesai)
+- Current phase: **REDESIGN v2 LIVE** — "Hai, saya ijam." (portfolio perkenalan diri)
+- Current work card: `design-portfolio-intro-plan.md` (siap + deploy)
+
+## Redesign v2 (2026-12-09) — commit `9879359`
+- Reka dalam FigCraft dulu (frame "PORTFOLIO — Hai, saya ijam. (1280)", id 814) — audit high = 0
+- Design language: gelap #0E0E11 + emas #C8863C, Playfair Display (display) + Space Grotesk (UI) + JetBrains Mono (label)
+- Ikon: Lucide inline SVG (ISC license) — network, bot, terminal, map, message-circle, git-branch, mail
+- Struktur: Navbar · Hero · Tentang Saya · Apa Saya Buat (3) · Projek (3 kad) · Hubungi · Footer
+- Deploy: push branch `feat/portfolio-intro` → merge main → Vercel auto-deploy — LIVE di https://ijam-intro.vercel.app/ (disahkan 2026-12-09)
+- A11y: skip-link, focus-visible, prefers-reduced-motion opt-in (reveal statik bila reduce)
+- **TODO**: pautan WhatsApp & Emel masih placeholder (`https://wa.me/` / `mailto:`) — tunggu Boss bagi nombor/emel sebenar
+- Branch `upgrade/retro-hardware` masih wujud (3 commits unpushed, sudah tidak dipakai design)
 
 ## Completed work cards
 - [x] 01 Page Skeleton
@@ -18,6 +28,7 @@
 
 ## In progress
 - Menunggu Boss test Work Card 01 → jawab `continue` untuk Kad 02
+- (v2) Menunggu Boss bagi nombor WhatsApp + emel untuk pautan hubungi
 
 ## Blockers
 - Tiada
@@ -28,6 +39,9 @@
 - Content: lengkap (intro + skills + projek + kontak) ✅
 - Design: Apple-like minimal + smooth animasi + pop cards + gradient orange→black ✅
 - CTA: "Hubungi Saya" → https://github.com/mshahrulnizam997-sudo ✅
+- (v2) Reka visual dalam FigCraft dahulu, ikut design language "Tech-Organik" gelap+emas ✅
+- (v2) Konsep: portfolio perkenalan diri — BUKAN company profile ✅
+- (v2) Ikon: Lucide free (ISC) — tiada lukisan custom ✅
 - Stack: HTML + CSS + Vanilla JS, tiada build step
 - Deploy: GitHub + Vercel
 
